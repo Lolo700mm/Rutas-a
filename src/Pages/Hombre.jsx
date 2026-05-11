@@ -3,15 +3,14 @@
 const Hombre = () => {
   return (
     <div>
-      <h3>Productos para Hombre</h3>
+      <h3>Productos para Caballeros</h3>
       <ul>
-        <li>Camisa</li>
+        <li>Camisetas</li>
         <li>Jeans</li>
-        <li>Zapatos</li>
-        <li>Reloj</li>
-        <li>Gafas de sol</li>
+        <li>Zapatillas</li>
+        <li>Gorras</li>
         <li>Perfumes</li>
-        <li>cinturon</li>
+       
 
         
       </ul>
